@@ -1,0 +1,10 @@
+tts/.venv/
+tts/voice/
+tts/tmp_edge/
+tts/*.log
+tts/*.html
+tts/__pycache__/
+audio-piper/
+*.bak.html
+tts/tmp/
+tts/test.*
